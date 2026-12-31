@@ -1,0 +1,3 @@
+REG GS33 ai 2 reg-52943206869-1
+
+[CodeROI-AI | AITime=30m | AIElapsedTime=30m | HumanTime=10m | AITimeBasis=agentMeasured | Platform=Anthropic | Prompter=cr-gs-dev | TicketType=Feature | TicketTypeConfidence=87 | ProjectAssociation=72e97663-f520-4302-b47b-932f111e7946 | ProjectAssociationName=GS Core | ProjectAssociationConfidence=82 | AgentCount=1 | RuleVersion=2026.06-ai-rules | Interface=ClaudeCode | Model=ClaudeOpus4.7 | SessionID=sess_fzpqq1k71k]
